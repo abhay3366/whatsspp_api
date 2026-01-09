@@ -1,0 +1,8 @@
+# WhatsApp Web JS auth/session files
+.wwebjs_auth/
+.wwebjs_cache/
+backend/.wwebjs_auth/
+backend/.wwebjs_cache/
+
+# Chromium cache
+Cache/
