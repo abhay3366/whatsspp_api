@@ -6,3 +6,9 @@ backend/.wwebjs_cache/
 
 # Chromium cache
 Cache/
+
+# WhatsApp / Puppeteer sessions
+backend/whatsapp_sessions/
+backend/.wwebjs_auth/
+backend/.wwebjs_cache/
+
